@@ -1,0 +1,7 @@
+Food    2000
+Housing 1500
+Transportation  1000
+Education   1400
+Entertainment   1600
+Shopping    2000
+Other   1500

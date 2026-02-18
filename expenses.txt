@@ -1,0 +1,7 @@
+2024-10-01 120.50 Food Lunch at a cafe
+2024-10-02 100.00 Transportation Fuel for Spouse's car
+2024-10-03 200.75 Entertainment Movie night
+2024-10-04 146.25 Housing Electricity bill
+2024-10-05 220.00 Education Stationery shopping
+2024-10-06 356.88 Shopping Clothing
+2024-10-07 130.37 Other Cat food
